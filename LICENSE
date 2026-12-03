@@ -1,22 +1,22 @@
-NOTAS DE LICENÇA
-================
+Copyright (c) 2026 Rodrigo Torquato Mazzoli - In Hoc Signo Ludimus. All rights reserved.
 
-Este arquivo não escolhe a licença do código. Diz o que já está
-combinado e o que fica com o Rodrigo.
+All games, code and original content by In Hoc Signo Ludimus are the exclusive
+property of Rodrigo Torquato Mazzoli. This repository may be read, but nothing
+in it that belongs to the studio may be copied, modified or redistributed
+without prior written permission.
 
-Código
-------
-A licença do código ainda não foi escolhida. A decisão é do Rodrigo
-(In Hoc Signo Ludimus). Entram nessa espera as pastas src/, engine/,
-ui/, systems/ e build/, e qualquer outro arquivo de programa que
-venha a existir.
-
-Até essa escolha, ninguém deve tratar o código deste repositório
-como se já tivesse uma licença livre publicada (MIT, GPL, Apache ou
-outra).
+Código e textos
+---------------
+O código (pastas src/, engine/, ui/, systems/ e build/, e qualquer
+outro arquivo de programa) e os textos em data/ (lore, falas, nomes
+e itens) são propriedade exclusiva de Rodrigo Torquato Mazzoli —
+In Hoc Signo Ludimus. Todos os direitos reservados. Podem ser lidos
+neste repositório, mas não podem ser copiados, modificados ou
+redistribuídos sem autorização por escrito. Não há licença de
+código aberto.
 
 O motor JavaScript reaproveitado é o de A Cruz de Montgisard, do
-mesmo estúdio:
+mesmo estúdio, e fica coberto por esta licença exclusiva:
 
   https://github.com/inhocsignoludimus/The-Cross-of-Montgisard
 
@@ -28,7 +28,7 @@ Arte — pasta art/
 A arte derivada do Flare fica sob a licença Creative Commons
 Atribuição-CompartilhaIgual 3.0 Internacional (CC-BY-SA 3.0).
 Versões posteriores podem ser usadas. É o que a seção 8 de
-docs/ART_SPEC.md fixou:
+docs/ART_SPEC.md fixou. O arquivo art/LICENSE permanece válido.
 
   Resumo em português:
     https://creativecommons.org/licenses/by-sa/3.0/deed.pt
@@ -61,17 +61,18 @@ Não entra em art/:
 
 Todo asset leva autor, licença e link no CREDITOS.txt.
 
-Texto de jogo — pasta data/
----------------------------
-A licença de lore, falas, nomes e itens ainda não foi escolhida.
-Acompanha a decisão do Rodrigo sobre o código e o conteúdo. Até
-lá, data/ não herda a licença de art/ só por estar ao lado.
+Textos de jogo — pasta data/
+----------------------------
+Os textos em data/ (lore, falas, nomes e itens) acompanham a
+licença exclusiva do código, acima. data/ não herda a licença de
+art/ só por estar ao lado.
 
 Fontes
 ------
 Nenhuma fonte está incluída. Se uma fonte entrar depois, a licença
 dela é a SIL Open Font License 1.1, que permite uso comercial e
 distribuição em web, APK e itch.io. A fonte permanece sob a OFL;
-o arquivo da fonte não vira CC-BY-SA.
+o arquivo da fonte não vira CC-BY-SA nem cai sob a licença
+exclusiva do estúdio.
 
   https://openfontlicense.org/

@@ -118,9 +118,9 @@ partir daí.
 
 ## Licenças
 
-A licença do **código** está pendente. O Rodrigo escolhe. Até lá,
-o código não está publicado sob MIT, GPL nem qualquer outra
-licença livre. O detalhe está em `LICENSE`.
+**Todos os direitos reservados** © 2026 Rodrigo Torquato Mazzoli — In Hoc Signo Ludimus.
+
+O **código** (incluindo `src/`, `engine/`, `ui/`, `systems/` e `build/`) e os textos em `data/` são propriedade exclusiva de Rodrigo Torquato Mazzoli. Estão disponíveis para consulta, mas **não** podem ser copiados, modificados ou redistribuídos sem autorização por escrito. Não há licença de código aberto. O detalhe está em `LICENSE`.
 
 A arte derivada do Flare fica em **CC-BY-SA 3.0**, e versões
 posteriores dessa licença podem ser usadas. Texturas e modelos CC0
@@ -130,9 +130,8 @@ podem entrar, com crédito. Ver `art/LICENSE` e `CREDITOS.txt`.
 Não entram assets non-commercial, nem material do Ultima Online ou
 da EA, nem arquivo sem autor, licença e link.
 
-A licença dos textos em `data/` acompanha a decisão do Rodrigo
-sobre o código e o conteúdo. `data/` não herda a licença de `art/`
-só por estar ao lado.
+Os textos em `data/` acompanham a licença exclusiva do código.
+`data/` não herda a licença de `art/` só por estar ao lado.
 
 ## Documentos
 
@@ -141,4 +140,4 @@ só por estar ao lado.
 - `docs/DATA_SCHEMA.md` — esquemas de chat, nomes, itens, magia,
   lore e `house.json`. Revisado pelo Claude.
 - `CREDITOS.txt` — créditos e a regra de ouro de cada asset.
-- `LICENSE` — notas de licença. O código continua em aberto.
+- `LICENSE` — licença exclusiva do código e dos textos; a arte em `art/` mantém CC-BY-SA 3.0 e as licenças de origem.
